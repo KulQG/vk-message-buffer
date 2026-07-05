@@ -9,7 +9,7 @@
 - Быстрый просмотр изображений
 ---
 ## Инструкция к использованию:
-1. Скачать .zip-пакет и распаковать в любом удобном месте или склонировать репозиторий: `git clone https://github.com/KulQG/vk-message-buffer.git`
+1. [Скачать .zip-пакет]([url](https://github.com/KulQG/vk-message-buffer/archive/refs/tags/release-vk-buffer-v.1.0.0.zip)) и распаковать в любом удобном месте или склонировать репозиторий: `git clone https://github.com/KulQG/vk-message-buffer.git`
 2. Перейти на [страницу расширений chrome](browser://extensions/) (работает на всех браузерах с chromium, это любой кроме safari и firefox)
 3. Включить режим разработчика: 
 <br /><img width="196" height="54" alt="image" src="https://github.com/user-attachments/assets/40177ceb-d697-45a2-b3b4-d82084b1586e" /> <br />
