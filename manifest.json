@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "VK Message Buffer",
+  "version": "1.0.1",
+  "description": "Буфер сообщений для VK — сохраняйте и быстро вставляйте текст, смайлики и картинки в диалоги",
+  "permissions": ["storage", "clipboardWrite"],
+  "host_permissions": [
+    "*://vk.com/*",
+    "*://*.vk.com/*",
+    "*://vk.ru/*",
+    "*://*.vk.ru/*",
+    "*://*.userapi.com/*",
+    "*://*.vkuserphoto.ru/*"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://vk.com/*",
+        "*://*.vk.com/*",
+        "*://vk.ru/*",
+        "*://*.vk.ru/*"
+      ],
+      "js": ["src/content/loader.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/content/*.js",
+        "src/ui/*.js",
+        "src/utils/*.js"
+      ],
+      "matches": [
+        "*://vk.com/*",
+        "*://*.vk.com/*",
+        "*://vk.ru/*",
+        "*://*.vk.ru/*"
+      ]
+    }
+  ],
+  "action": {
+    "default_title": "VK Message Buffer",
+    "default_popup": "src/popup/popup.html"
+  }
+}
